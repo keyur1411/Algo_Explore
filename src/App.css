@@ -1,0 +1,118 @@
+
+/* App.css */
+body {
+  font-family: "Poppins", sans-serif; /* change to any font */
+}
+/* --------- ROOT THEME COLORS --------- */
+
+:root {
+  --primary: #00b7ff;
+  --button: #1976d2;
+  --button-hover: #125aa8;
+  --card-bg: #fff;
+  --radius: 14px;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* --------- CONTAINER --------- */
+.container {
+  max-width: 1200px;
+  margin: 40px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+/* --------- HEADER --------- */
+.header {
+  grid-column: 1 / -1;
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--primary);
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* --------- CARD --------- */
+.card {
+  width: 100%;
+  max-width: 380px;
+  background: var(--card-bg);
+  padding: 18px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* --------- IMAGE --------- */
+.img-responsive {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  margin-bottom: 15px;
+}
+
+/* --------- TITLE --------- */
+.card-title {
+  font-size: 1.5rem;
+  margin: 10px 0;
+  text-align: center;
+  color: #333;
+  font-weight: 600;
+}
+
+/* --------- CONTENT TEXT --------- */
+.content {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 15px;
+  padding: 0 6px;
+}
+
+/* --------- BUTTON --------- */
+.button {
+  display: inline-block;
+  padding: 10px 22px;
+  background: var(--button);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.2s ease, transform 0.2s ease;
+  margin-top: auto;
+}
+
+.button:hover {
+  background: var(--button-hover);
+  transform: translateY(-2px);
+}
+
+/* --------- FADE-IN ANIMATION --------- */
+.grow {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
